@@ -30,7 +30,7 @@ proporcional a $x$, un comportamiento de oscilador armónico al cual se lo ident
 que esta aproximación deje de ser suficiente. Si se agrega un término
 cúbico a la fuerza restauradora, se obtiene la ecuación de Duffing,
 \begin{equation}
-\ddot{x}+\Gamma\dot{x}+\omega_0x+\alpha x^3
+\ddot{x}+\Gamma\dot{x}+\omega_0^2x+\alpha x^3
 =F_0\cos(2\pi f_{\mathrm{exc}}t),
 \label{eq:intro-duffing}
 \end{equation}
@@ -47,40 +47,50 @@ x(t) = A_0 e^{-\Gamma/2} cos(\omega_0 t).
 \label{eq:Solucion-OAAm}
 \end{equation}
 
-Si la oscilación en lugar de libre pasa a ser forzada pero manteniéndose en el régimen lineal la ecuación del movimiento mantiene la solución ya dada en la Ecuación \ref{eq:Solucion-OAAm}. En la caracterización de osciladores de interés estudiar lo que se conoce como respuesta en frecuencia del dispositivo, la dependencia de la energía que adquiere como función de la frecuencia de la excitación externa. Cerca de $f_0$ esta respuesta sigue un perfil lorentziano. Por lo tanto, el cuadrado de la amplitud viene dado por la Ecuación \ref{eq:Lorentziana_Lineal}
+Si la oscilación en lugar de libre pasa a ser forzada pero manteniéndose en el régimen lineal la ecuación del movimiento mantiene esta misma forma de solución. En la caracterización de osciladores de interés estudiar lo que se conoce como respuesta en frecuencia del dispositivo, la dependencia de la energía que adquiere como función de la frecuencia de la excitación externa. Cerca de $f_0$ esta respuesta sigue un perfil lorentziano. Por lo tanto, el cuadrado de la amplitud viene dado por la Ecuación \ref{eq:Lorentziana_Lineal}, relación que se obtiene de sustituir la solución homogénea en la ecuación inhomogénea del caso lineal.
 \begin{equation}
 |A|^2(\omega) =  \frac{F_0^2}{(\omega_0^2 - \omega^2)^2 + \left(\frac{\omega\,\omega_0}{Q}\right)^2},
 \label{eq:Lorentziana_Lineal}
 \end{equation}
 donde Q es el factor de calidad del resonador definido como $Q = \frac{\omega_0}{\Gamma}$.
 
-Cuando $\alpha>0$, la frecuencia aumenta con la
-amplitud $A$ de la oscilación. Para corrimientos pequeños, el aumento es
-aproximadamente proporcional a $A^2$. Este comportamiento se conoce como
-endurecimiento. Al barrer la frecuencia de excitación con $F_0$ fijo, la
-curva de respuesta se inclina hacia frecuencias mayores, como se muestra
+Cuando $\alpha>0$, la independencia de la frecuencia con la amplitud se pierde al abandonar el régimen lineal. Este comportamiento se conoce como
+endurecimiento. Para una amplitud $F_0$ fija el efecto sobre la respuesta en frecuencia es que la
+curva del oscilador lineal se inclina hacia frecuencias mayores, como se muestra
 en la Figura~\ref{fig:intro-duffing}. Para una excitación suficientemente
 grande, pueden coexistir dos amplitudes estables a una misma frecuencia.
 La amplitud medida depende entonces del sentido del barrido, lo que da
-lugar a la histéresis.
+lugar a la histéresis. 
 
 \begin{figure}[tb]
 \centering
 \includegraphics[width=.8\linewidth,trim=6bp 0 -6bp 0,clip=false]{figuras/respuesta_duffing.pdf}
 \caption{Respuesta de un oscilador forzado cerca de la resonancia lineal
 $f_0$. Se comparan el caso lineal y el caso con endurecimiento para una
-misma amplitud de fuerza. El tramo discontinuo indica soluciones inestables.
+misma amplitud de fuerza. El tramo discontinuo indica soluciones inestables en configuraciones de lazo abierto.
 En el intervalo donde se superponen las dos ramas estables, la respuesta
-depende del sentido del barrido. Las curvas son teóricas.}
+depende del sentido del barrido. Las curvas son teóricas y provienen de soluciones a la Ecuación \ref{eq:intro-duffing}.}
 \label{fig:intro-duffing}
 \end{figure}
 
-El corrimiento de la frecuencia con la amplitud permite que el modo
+Para corrimientos pequeños, la frecuencia aumenta de forma
+aproximadamente proporcional a $A^2$. En ese caso el movimiento libre del oscilador ya no es el descrito por la Ecuación \ref{eq:Solucion-OAAm}, pues la frecuencia $\omega$ pasa a ser dependiente del tiempo y a la par de la amplitud. Teniendo en cuenta
+\begin{equation}
+f \propto A^2,
+\end{equation}
+la Ecuación \ref{eq:Solucion-OAAm} y el hecho de que a bajas amplitudes el oscilador entra en régimen lineal, la dependencia tmeporal de la frecuencia se espera de la forma
+\begin{equation}
+f(t) \approx f_0 + \left(f_{\text{exc}} - f_0\right) e^{-\Gamma t}
+\label{eq:freq-ringdown}
+\end{equation}
+cuando el oscilador es liberado de una excitación que lo movía con frecuencia $f_{\mathrm{exc}}$. 
+
+En algunos resonadores, el corrimiento de la frecuencia con la amplitud permite que el modo
 principal se acerque a una relación de frecuencias simple con otro modo de oscilación de
 la misma estructura. Por ejemplo, si $f_1$ es la frecuencia de oscilación
 del modo principal y $f_3$ la de un modo superior, la condición
-$f_3\simeq 3f_1$ corresponde a una resonancia interna 1:3 cuando el
-acoplamiento entre ambos permite el intercambio de energía.
+$f_3\simeq 3f_1$ corresponde a una resonancia interna 1:3 donde el
+acoplamiento permite el intercambio de energía entre ambos.
 
 Durante la excitación, el modo de mayor frecuencia puede almacenar parte
 de la energía que recibe del modo principal. Al apagar la fuerza externa,
@@ -95,6 +105,7 @@ desde el régimen lineal hasta el no lineal y evaluar si presenta señales
 compatibles con una resonancia interna 1:3. Para ello se estudia cómo se
 desplaza el pico al variar la amplitud de excitación y se compara la
 respuesta al barrer la frecuencia en ambos sentidos. También se registra
-la oscilación libre tras apagar la excitación (\textit{ringdown}). En estos
-registros se analiza si el decaimiento comienza de inmediato o si existe
+la oscilación libre tras apagar la excitación (\textit{ringdown}) buscando 
+parametrizar los decaimientos exponenciales en amplitud y frecuencia. En estos
+registros se analiza adicionalmente si el decaimiento comienza de inmediato o si existe
 tiempo de coherencia.
