@@ -16,25 +16,14 @@ discontinuo al ajuste constante para $V_{\mathrm{ac}}\ge0.14$ V.}
 \begin{figure}[!t]
 \centering
 \includegraphics[width=\columnwidth,trim=14.6bp 0 -14.6bp 0,clip=false]{../Figuras_paper/figure_2_lorentzian_hysteresis.pdf}
-\caption{\textbf{(a)} Barrido de baja amplitud y ajuste del m\'odulo $R$ con un t\'ermino constante m\'as la ra\'iz cuadrada de un perfil lorentziano. \textbf{(b)} Barrido de ida y vuelta
-a amplitud mayor.}
+\caption{\textbf{(a)} Barrido con amplitud nominal de excitaci\'on $V_{\mathrm{ac}}=\SI{2}{\milli\volt}$ y ajuste del m\'odulo $R$ con un t\'ermino constante m\'as la ra\'iz cuadrada de un perfil lorentziano. \textbf{(b)} Barridos de ida y vuelta con amplitud nominal de excitaci\'on $V_{\mathrm{ac}}=\SI{100}{\milli\volt}$.}
 \label{fig:lineal-histeresis}
 \end{figure}
 
 \begin{figure*}[!t]
 \centering
-\makebox[.32\textwidth][c]{\includegraphics[height=.25\textwidth,trim=-1.3bp 0 1.3bp 0,clip=false]{../Figuras_paper/ringdown_1625_raw_channels_inset.pdf}}%
-\makebox[.32\textwidth][c]{\includegraphics[height=.25\textwidth,trim=14.4bp 0 -14.4bp 0,clip=false]{../Figuras_paper/ringdown_1625_decay_semilog_inset.pdf}}%
-\makebox[.32\textwidth][c]{\includegraphics[height=.25\textwidth,trim=8.6bp 0 -8.6bp 0,clip=false]{../Figuras_paper/ringdown_1625_spectrogram_logpower.pdf}}%
-\caption{Registro de ringdown. \textbf{(a)} Señales de CH1 (respuesta detectada,
-eje izquierdo en mV) y CH2 (excitación, eje derecho en V), con escalas verticales
-distintas. El recuadro muestra 150 muestras de CH2 en una ventana de
-\SI{60}{\micro\second} previa al corte de la excitación. \textbf{(b)} Señal de
-CH1 filtrada con un filtro pasabandas Butterworth, con cortes en 63 y 70 kHz
-(diseño $N=4$), aplicado en ambos sentidos para evitar desfase, junto con su
-envolvente y el ajuste exponencial (línea negra discontinua). El recuadro de (b)
-muestra la envolvente y el mismo ajuste en escala semilogarítmica. \textbf{(c)}
-Espectrograma de potencia en escala logarítmica.}\label{fig:ringdown-1625}
+\includegraphics[width=92mm]{../Figuras_paper/ringdown_1625_four_panel_final.pdf}
+\caption{Registro de ringdown 1625. \textbf{(a)} Canales originales CH1 (mV) y CH2 (V); el recuadro muestra 150 muestras de CH2 en una ventana de \SI{60}{\micro\second} antes del corte. \textbf{(b)} Señal filtrada de CH1, envolvente medida y ajuste exponencial existente, que incluye el offset $C$; la línea vertical marca $t_{\mathrm{coh}}\approx\SI{50}{\milli\second}$. \textbf{(c)} Espectrograma de potencia relativa con el seguimiento del pico central y su ajuste exponencial $f_c(t)=f_\infty+\Delta f\exp[-\lambda_f(t-t_f)]$. \textbf{(d)} Datos y rectas de las linealizaciones $\ln[(A-C)/A_{\mathrm{ref}}]$ y $\ln[(f_c-f_\infty)/\Delta f_{\mathrm{ref}}]$, ambos frente al mismo tiempo desde el corte. El sombreado indica el intervalo de ajuste de la frecuencia (60--144 ms); el ajuste de envolvente se conserva para el intervalo original desde 50 ms hasta el final del registro.}\label{fig:ringdown-1625}
 \end{figure*}
 
 La Figura~\ref{fig:barridos-amplitud} re\'une los barridos corregidos,
@@ -82,11 +71,10 @@ la Fig.~\ref{fig:lineal-histeresis}(b). La inclinaci\'on hacia frecuencias
 mayores y el salto entre ramas son cualitativamente consistentes con el
 endurecimiento y la hist\'eresis descritos en la introducci\'on.
 
-La Figura~\ref{fig:ringdown-1625} muestra el registro en torno al corte de la
-excitación. Antes del corte, CH2 registra la excitación activa; su caída señala
-el corte. CH1 muestra la respuesta detectada. Después del corte, su envolvente
-permanece casi constante durante un intervalo inicial y luego disminuye.
-Llamamos tiempo de coherencia a la duración de ese intervalo.
+La Figura~\ref{fig:ringdown-1625} muestra un registro de \textit{ringdown}.
+Después del corte de la excitación, la envolvente de CH1 permanece casi
+constante durante un intervalo inicial y luego disminuye. Este intervalo
+corresponde al tiempo de coherencia definido en la Introducción.
 
 La señal de CH1 de la Figura~\ref{fig:ringdown-1625}(b) se filtró con un
 Butterworth pasabandas, con cortes en 63 y 70 kHz (diseño $N=4$), aplicado en
@@ -95,55 +83,60 @@ ambos sentidos para evitar desfase.
 
 El ajuste exponencial de la envolvente comienza cerca de
 \SI{50}{\milli\second} e incluye un término constante. De él se estima
-$Q\simeq1.6\times10^4$. Este valor se obtiene de la tasa de decaimiento
-libre, mientras que el $Q$ del barrido se obtiene del ajuste del pico durante
-la excitación.
+$Q=(1{,}57\pm0{,}02)\times10^4$, obtenido de la tasa de decaimiento libre.
+La incertidumbre se estimó mediante bootstrap de residuos en bloques
+temporales de 5--10 ms, con $f_0$ fijo. La comparación cuantitativa con el $Q$ del barrido queda pendiente de actualizar
+este último según el nuevo método. Si ambos valores difieren, las condiciones
+de vacío podrían contribuir a esa diferencia.
 
-El espectrograma muestra la portadora cerca de \SI{67.5}{\kilo\hertz} al
-comienzo del registro. Durante la meseta se distinguen un par de bandas
-laterales prominentes y trazas más débiles, que se acercan a la portadora.
-Hacia el final del tiempo de coherencia, las trazas dejan de distinguirse.
-Luego la portadora baja hacia \SI{65}{\kilo\hertz}. La frecuencia inicial
-queda cerca de la meseta observada en los barridos, mientras que la frecuencia
-final queda cerca de la resonancia lineal.
+El espectrograma muestra la componente espectral central cerca de
+\SI{67.5}{\kilo\hertz} al comienzo del registro. Durante la meseta se
+distinguen cuatro bandas laterales, que se acercan a la componente central.
+Hacia el final del tiempo de coherencia, las bandas dejan de distinguirse.
+Luego la componente central baja hacia \SI{65}{\kilo\hertz}. En la resolución
+de 50 Hz del espectrograma, la frecuencia dominante al comienzo
+($67{,}45\,\mathrm{kHz}$) difiere en unos 50 Hz de la meseta de los barridos
+($67{,}40\,\mathrm{kHz}$), y al final ($65{,}10\,\mathrm{kHz}$) en 20 Hz de
+$f_0$ ($65{,}08\,\mathrm{kHz}$). Ambas diferencias son menores que un bin y
+no se resuelven en este análisis.
+
+La linealización de la envolvente del ajuste existente en (b) y de la frecuencia en (c) se muestra en (d) respecto del mismo origen temporal. Las tasas exponenciales independientes son $\lambda_A=13{,}04\,\mathrm{s}^{-1}$ y $\lambda_f=27{,}48\,\mathrm{s}^{-1}$; con el eje temporal en milisegundos, las pendientes son $-0{,}0130$ y $-0{,}0275\,\mathrm{ms}^{-1}$. Su cociente en magnitud es $|m_f/m_A|=2{,}11$, aproximadamente el doble, aunque los ajustes corresponden a intervalos distintos: 50--200 ms para la envolvente y 60--144 ms para la frecuencia.
 
 \onecolumngrid
 \clearpage
 \begin{figure}[H]
 \centering
 \includegraphics[width=.95\textwidth]{../Figuras_paper/ringdown_coherence_spectrogram_mosaic.pdf}
-\caption{Espectrogramas de ocho registros de ringdown. Los rótulos indican
- el tiempo de coherencia estimado a partir de la envolvente. El eje temporal
- empieza en el corte de la excitación ($t=0$). En orden por filas, los tiempos
- finales son \SI{254.3}{\milli\second}, \SI{250.5}{\milli\second},
- \SI{248.4}{\milli\second} y \SI{180.7}{\milli\second} en la primera
- fila, y \SI{125.8}{\milli\second}, \SI{167.1}{\milli\second},
- \SI{235.5}{\milli\second} y \SI{224.1}{\milli\second} en la
- segunda. La ventana de frecuencias va de \SI{64.6}{\kilo\hertz} a
- \SI{68.8}{\kilo\hertz}. Los ticks, sin etiquetas numéricas, tienen
- pasos de \SI{50}{\milli\second} en tiempo y \SI{1}{\kilo\hertz}
- en frecuencia.}
+\caption{Espectrogramas de ocho registros de ringdown, adquiridos con una amplitud nominal de excitación $V_{\mathrm{ac}}=1{,}5\,\mathrm{V}$. Los rótulos indican el tiempo de coherencia estimado a partir de la envolvente. El eje horizontal muestra el tiempo desde el corte de la excitación ($t=0$), en milisegundos, y llega hasta el final de cada registro; el eje vertical muestra la frecuencia en kilohertz, con un intervalo común de 64,6 a 68,8 kHz. En todos los paneles, los ticks principales, sin etiquetas numéricas, se separan 50 ms en tiempo y 1 kHz en frecuencia.}
 \label{fig:mosaico-ringdowns}
 \end{figure}
 \twocolumngrid
 
 % TODO: Mencionar que en los registros analizados no se observó una relación marcada entre el tiempo de coherencia y la amplitud al momento de cortar la excitación.
 
-La Figura~\ref{fig:mosaico-ringdowns} compara ocho espectrogramas. Los
-tiempos de coherencia, estimados visualmente a partir de la envolvente, van
-de aproximadamente 18 a \SI{49}{\milli\second}. Arriba a la izquierda, el
-registro de unos \SI{49}{\milli\second} muestra un par lateral principal.
-El registro de unos \SI{20}{\milli\second}, en el panel siguiente, también
-muestra un par principal pese a tener un intervalo mucho más corto. En
-cambio, los dos registros de aproximadamente 49 y \SI{48}{\milli\second}
-tienen duraciones parecidas, pero en el de 48 ms se distinguen bandas
-adicionales débiles. En estos ejemplos, el número de bandas visibles no
-sigue una relación directa con el tiempo de coherencia. Chen y colaboradores
-relacionaron la duración de la coherencia con la separación de las bandas
-laterales, que usaron para estimar la tasa de intercambio de energía
-\cite{chen-2017}.
+La Figura~\ref{fig:mosaico-ringdowns} reúne los espectrogramas de ocho
+registros de \textit{ringdown}. Sus tiempos de coherencia, estimados por
+inspección de las envolventes, van aproximadamente de 18 a 49\,ms. La
+Figura~\ref{fig:ringdown-1625} muestra por separado el registro de unos
+50\,ms.
 
-Para seguir la evolución temporal de la frecuencia durante el ringdown, la Fig.~\ref{fig:frecuencia-instantanea-ringdowns} reúne las trazas de frecuencia instantánea de tres registros y los espectrogramas correspondientes. Los recuadros permiten asociar cada trayectoria con la estructura espectral del registro, mientras que los rótulos indican sus tiempos de coherencia. La figura complementa la comparación anterior al mostrar conjuntamente la evolución temporal de la frecuencia y las bandas laterales observadas en cada caso.
+En los registros de 20 y 26\,ms sobresalen dos bandas laterales, una a cada
+lado de la componente central. En el de 18\,ms, de tiempo de coherencia
+comparable, se distinguen bandas más alejadas de la componente central. En el
+de unos 49\,ms apenas se distingue una segunda pareja. Los registros de 43 y
+48\,ms muestran bandas débiles en frecuencias parecidas, más fáciles de
+distinguir en el de 48\,ms. En conjunto, registros con tiempos de coherencia similares pueden mostrar
+un número distinto de bandas laterales visibles.
+
+
+Para seguir la evolución temporal de la frecuencia durante el ringdown, la Fig.~\ref{fig:frecuencia-instantanea-ringdowns} reúne las trazas de frecuencia instantánea de tres registros y los espectrogramas correspondientes. Los recuadros permiten asociar cada trayectoria con la estructura espectral del registro, mientras que los rótulos indican sus tiempos de coherencia. Las trazas de
+frecuencia instantánea se estimaron a partir de CH1 filtrada con un pasabandas
+Butterworth de 63--72 kHz (diseño de orden 4), aplicado en ambos sentidos.
+Los cruces ascendentes por cero se localizaron por interpolación lineal; a
+cada intervalo entre cruces consecutivos se asignó
+$f_{\mathrm{inst}}=1/(t_{i+1}-t_i)$ en su punto medio. Durante el tiempo de coherencia, la presencia de más bandas laterales visibles es
+compatible con una modulación de amplitud más marcada de la oscilación,
+reflejada en fluctuaciones de mayor amplitud de su envolvente.
 
 \begin{figure}[!t]
 \centering
