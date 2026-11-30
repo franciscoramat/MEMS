@@ -1,8 +1,5 @@
 \section{INTRODUCCIÓN}
 
-% TODO:
-% Se hace MUY poco enfasis en la solucion a la ec. de movimiento. 
-% La raiz cuadrada de lorentziana ni aparece
 
 Un resonador microelectromecánico (MEMS) es una estructura mecánica
 micrométrica cuyo movimiento se puede excitar y detectar eléctricamente. En
@@ -47,6 +44,7 @@ x(t) = A_0 e^{-\frac{\Gamma}{2}t} cos(\omega_0 t + \phi).
 \label{eq:Solucion-OAAm}
 \end{equation}
 
+donde la fase $\phi$, asociada a la posición inicial del oscilador, es constante.
 En la caracterización de osciladores de interés estudiar lo que se conoce como respuesta en frecuencia del dispositivo, la dependencia de la energía que adquiere como función de $f_{\mathrm{exc}}$ cuando se lo fuerza externamente. La solución a la ecuación del movimiento para el oscilador forzado en el régimen lineal mantiene la misma forma que la dada en la Ecuación \ref{eq:Solucion-OAAm}. Sustituyéndola en la ecuación para el oscilador armónico lineal se haya que cerca de $f_0$ la respuesta en frecuencia sigue un perfil lorentziano cuyo máximo se da cuando $f_{\mathrm{exc}} = f_0$. Es decir, que el cuadrado de la amplitud adquiere una dependencia como la dada en la Ecuación \ref{eq:Lorentziana_Lineal}, donde $\omega = 2\pi f_{\mathrm{exc}}$ y $\omega_0 = 2\pi f_0$. 
 \begin{equation}
 |A|^2(\omega) =  \frac{F_0^2}{(\omega_0^2 - \omega^2)^2 + \left(\frac{\omega\,\omega_0}{Q}\right)^2},
@@ -54,9 +52,7 @@ En la caracterización de osciladores de interés estudiar lo que se conoce como
 \end{equation}
 donde Q es el factor de calidad del resonador definido como $Q = \frac{\omega_0}{\Gamma}$.
 
-Cuando $\alpha>0$, la independencia de la frecuencia con la amplitud se pierde al abandonar el régimen lineal. Este comportamiento se conoce como
-endurecimiento. Para una amplitud $F_0$ fija el efecto sobre la respuesta en frecuencia es que la
-curva del oscilador lineal se inclina hacia frecuencias mayores, como se muestra
+Cuando $\alpha>0$, la independencia de la frecuencia con la amplitud se pierde al abandonar el régimen lineal. Este comportamiento se conoce como endurecimiento. Para una amplitud $F_0$ fija el efecto sobre la respuesta en frecuencia es que la curva del oscilador lineal se inclina hacia frecuencias mayores, como se muestra
 en la Figura~\ref{fig:intro-duffing}. Para una excitación suficientemente
 grande, pueden coexistir dos amplitudes estables a una misma frecuencia.
 La amplitud medida depende entonces del sentido del barrido, lo que da
@@ -73,17 +69,31 @@ depende del sentido del barrido. Las curvas son teóricas y provienen de solucio
 \label{fig:intro-duffing}
 \end{figure}
 
-Para corrimientos pequeños, la frecuencia aumenta de forma
-aproximadamente proporcional a $A^2$. En ese caso el movimiento libre del oscilador ya no es el descrito por la Ecuación \ref{eq:Solucion-OAAm}, pues la frecuencia $\omega$ pasa a ser dependiente del tiempo y a la par de la amplitud. Teniendo en cuenta
+%
+%Para corrimientos pequeños, la frecuencia aumenta de forma aproximadamente proporcional a $A^2$. En ese caso %el movimiento libre del oscilador ya no es el descrito por la Ecuación \ref{eq:Solucion-OAAm}. pues la %frecuencia $\omega$ pasa a ser dependiente del tiempo y decae a la par de la amplitud. Teniendo en cuenta
+%\begin{equation}
+%f \propto A^2,
+%\end{equation}
+%la Ecuación \ref{eq:Solucion-OAAm} y el hecho de que a bajas amplitudes el oscilador entra en régimen lineal, %la dependencia temporal de la frecuencia se espera de la forma
+%\begin{equation}
+%f(t) \approx f_0 + \left(f_{\text{exc}} - f_0\right) e^{-\Gamma t}
+%\label{eq:freq-ringdown}
+%\end{equation}
+%cuando el oscilador es liberado de una excitación que lo movía con frecuencia $f_{\mathrm{exc}}$. 
+%
+
+Pasando al movimiento libre del oscilador de Duffing, lo que se tiene es que el movimiento ya no es descrito por la Ecuación \ref{eq:Solucion-OAAm}. Pues la fase $\phi$ pasa a ser dependiente del tiempo, una $\phi(t)$. Sustituyendo
 \begin{equation}
-f \propto A^2,
+x(t) = A(t) cos(\omega_0 t + \phi(t)).
+\label{eq:Solucion-Duffing-Libre}
 \end{equation}
-la Ecuación \ref{eq:Solucion-OAAm} y el hecho de que a bajas amplitudes el oscilador entra en régimen lineal, la dependencia temporal de la frecuencia se espera de la forma
+en la Ecuación \ref{eq:intro-Duffing} se obtiene que la amplitud de oscilación mantiene la forma de decaimiento exponencial ya encontrada en el oscilador lineal y es independiente de $\alpha$.
+Mientras que para la fase se encuentra
 \begin{equation}
-f(t) \approx f_0 + \left(f_{\text{exc}} - f_0\right) e^{-\Gamma t}
-\label{eq:freq-ringdown}
+\dot{\phi}(t) = \frac{3\alpha}{2\omega_0} A^2.
+\label{eq:Derivada-fase}
 \end{equation}
-cuando el oscilador es liberado de una excitación que lo movía con frecuencia $f_{\mathrm{exc}}$. 
+De estas ecuaciones se ve que es posible caracterizar los coeficientes característicos de la ecuación de movimiento del sistema forzado a partir de la oscilación libre. En la literatura \cite{Polunin}, el movimiento de oscilación libre se estudia mediante ensayos conocidos como $ring downs$ los cuales consisten en forzar al sistema a oscilar en su frecuencia de resonancia para una dada amplitud y apagar la excitación externa, de modo que se vea una oscilación libre cuya condición inicial es la de resonancia.
 
 Los picos de la respuesta en frecuencia de un oscilador, donde la transferencia de energía es máxima se dan en 
 lo que se conoce como frecuencias de resonancia. En el caso del oscilador lineal la frecuencia de resonancia es $f_0$, mientras que en el oscilador de Duffing crece con el cuadrado de la amplitud. Cuando un sistema
@@ -95,7 +105,7 @@ $f_3\simeq 3f_1$ corresponde a una resonancia interna 1:3 donde el
 acoplamiento permite el intercambio de energía entre ambos.
 
 Durante la excitación, el modo de mayor frecuencia puede almacenar parte
-de la energía que recibe del modo principal. Al apagar la fuerza externa,
+de la energía que recibe del modo principal. Al realizar un $ring down$ y apagar la fuerza externa,
 puede devolver esa energía al modo principal y mantener casi constantes su
 amplitud y su frecuencia durante un breve intervalo de tiempo, llamado tiempo de coherencia. En ese intervalo,
 el intercambio de energía puede dar lugar a bandas laterales, que son
