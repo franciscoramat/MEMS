@@ -1,9 +1,8 @@
 \section{INTRODUCCIÓN}
 
-
 Un resonador microelectromecánico (MEMS) es una estructura mecánica
 micrométrica cuyo movimiento se puede excitar y detectar eléctricamente. En
-este trabajo se estudia el resonador A5, cuya parte móvil se encuentra entre
+este trabajo se estudia un resonador, cuya parte móvil se encuentra entre
 dos electrodos en forma de peine, como se muestra en la
 Figura~\ref{fig:intro-a5}. Al moverse la estructura, cambia la capacitancia
 entre los dientes de los peines. Esta variación permite detectar la
@@ -13,7 +12,7 @@ oscilación a partir de una señal eléctrica.
 \centering
 \includegraphics[width=.95\linewidth]{figuras/ImagenResonador.png}
 % Micrografía SEM del resonador y sus extremos.
-\caption{Micrografía del resonador A5. En el centro se ven las vigas de la
+\caption{Micrografía del resonador a estudiar. En el centro se ven las vigas de la
 parte móvil y, por encima y por debajo, los electrodos en forma de peine.
 La barra de escala corresponde a \SI{10}{\micro\metre}. En la parte superior derecha
 se muestra el anclaje del resonador que conforma sus extremos.}
@@ -37,7 +36,7 @@ cúbico. La fuerza periódica tiene amplitud $F_0$ y frecuencia
 $f_{\mathrm{exc}}$.
 
 En el régimen lineal, la frecuencia de oscilación libre es prácticamente
-independiente de la amplitud y la energía del sistema es proporcional al cuadrado de la amplitud. Si el oscilador se mueve en ausencia de fuerza externa, la ecuación del movimiento es la Ecuación \ref{eq:intro-duffing} en su versión homogénea y sin el término cúbico. En ese caso la solución viene dada por
+independiente de la amplitud y la energía del sistema es proporcional su cuadrado. Si el oscilador se mueve en ausencia de fuerza externa, la ecuación del movimiento es la Ecuación \ref{eq:intro-duffing} en su versión homogénea y sin el término cúbico. Si el amortiguamiento es bajo la solución viene dada por
 
 \begin{equation}
 x(t) = A_0 e^{-\frac{\Gamma}{2}t} cos(\omega_0 t + \phi).
@@ -87,16 +86,15 @@ Pasando al movimiento libre del oscilador de Duffing, lo que se tiene es que el 
 x(t) = A(t) cos(\omega_0 t + \phi(t)).
 \label{eq:Solucion-Duffing-Libre}
 \end{equation}
-en la Ecuación \ref{eq:intro-Duffing} se obtiene que la amplitud de oscilación mantiene la forma de decaimiento exponencial ya encontrada en el oscilador lineal y es independiente de $\alpha$.
+en la Ecuación \ref{eq:intro-duffing} se obtiene que la amplitud de oscilación mantiene la forma de decaimiento exponencial ya encontrada en el oscilador lineal y es independiente de $\alpha$.
 Mientras que para la fase se encuentra
 \begin{equation}
 \dot{\phi}(t) = \frac{3\alpha}{2\omega_0} A^2.
 \label{eq:Derivada-fase}
 \end{equation}
-De estas ecuaciones se ve que es posible caracterizar los coeficientes característicos de la ecuación de movimiento del sistema forzado a partir de la oscilación libre. En la literatura \cite{Polunin}, el movimiento de oscilación libre se estudia mediante ensayos conocidos como $ring downs$ los cuales consisten en forzar al sistema a oscilar en su frecuencia de resonancia para una dada amplitud y apagar la excitación externa, de modo que se vea una oscilación libre cuya condición inicial es la de resonancia.
+De estas ecuaciones se ve que es posible caracterizar los coeficientes característicos de la ecuación de movimiento del sistema forzado a partir de la oscilación libre. En la literatura \cite{Polunin-2016}, el movimiento de oscilación libre se estudia mediante ensayos conocidos como \textit{ring downs} los cuales consisten en forzar al sistema a oscilar en su frecuencia de resonancia para una dada amplitud y apagar la excitación externa, de modo que se vea una oscilación libre cuya condición inicial es la de resonancia.
 
-Los picos de la respuesta en frecuencia de un oscilador, donde la transferencia de energía es máxima se dan en 
-lo que se conoce como frecuencias de resonancia. En el caso del oscilador lineal la frecuencia de resonancia es $f_0$, mientras que en el oscilador de Duffing crece con el cuadrado de la amplitud. Cuando un sistema
+Los picos de la respuesta en frecuencia de un oscilador, donde la transferencia de energía es máxima, se dan en  lo que se conoce como frecuencias de resonancia. En el caso del oscilador lineal la frecuencia de resonancia es $f_0$, mientras que en el oscilador de Duffing crece con el cuadrado de la amplitud. Cuando un sistema
 se encuentra moviéndose a una frecuencia de resonancia, se dice que se encuentra en uno de sus modos normales de oscilación. A su vez, cuando un a estructura oscila a una frecuencia determinada, aparecen en el espectro en frecuencia picos de transferencia de energía a frecuencias que son múltiplos enteros de ella. 
 En algunos dispositivos, el corrimiento de la frecuencia de resonancia con la amplitud permite que un modo normal se acerque a una relación entera de frecuencias con la de otro modo normal de
 la misma estructura. Por ejemplo, si $f_1$ es la frecuencia de oscilación

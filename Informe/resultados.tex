@@ -33,7 +33,7 @@ discontinuo al ajuste constante para $V_{\mathrm{ac}}\ge0.14$ V.}
 \begin{minipage}[t]{.49\textwidth}
 \vspace{0pt}\centering
 \includegraphics[width=.80\linewidth]{../Figuras_paper/ringdown_1625_decay.pdf}\\[-1pt]
-\includegraphics[width=.90\linewidth]{../Figuras_paper/ringdown_1625_linearized_exponential_fits.pdf}
+\includegraphics[width=.80\linewidth]{../Figuras_paper/ringdown_1625_linearized_exponential_fits.pdf}
 \end{minipage}%
 \end{minipage}%
 \caption{Registro de ringdown 1625. \textbf{(a)} Señales originales de Canal 1 y Canal 2 alineadas con el corte; el recuadro muestra la envolvente suavizada de Canal 2 antes del corte. \textbf{(b)} Señal filtrada de Canal 1, envolvente medida y ajuste exponencial existente. \textbf{(c)} Espectrograma de potencia relativa, cresta central seguida y ajuste exponencial de frecuencia. \textbf{(d)} Datos y rectas de las linealizaciones logarítmicas de la envolvente y de la frecuencia central, ambas respecto del mismo tiempo desde el corte. Las pendientes son $m_A=-0{,}0130\,\mathrm{ms}^{-1}$ para la envolvente y $m_f=-0{,}0275\,\mathrm{ms}^{-1}$ para la frecuencia central; los intervalos de ajuste son 50--200 ms para la envolvente y 60--144 ms para la frecuencia.}\label{fig:ringdown-1625}
@@ -51,7 +51,8 @@ $V_{\mathrm{ac}}\ge\SI{0.14}{\volt}$. Entre \SI{0.14}{\volt} y
 \SI{0.86}{\volt}, la posici\'on del m\'aximo no cambia significativamente.
 La media de las frecuencias de pico en los 72 barridos de este intervalo es
 \((67{,}40\pm0{,}02)\,\mathrm{kHz}\), donde la dispersi\'on es la
-desviaci\'on est\'andar muestral.
+desviaci\'on est\'andar muestral. Este estancamiento de la frecuencia de resonancia se debe a que el
+resonador ingresa en un régimen de resonancia interna y esa es la frecuencia del acople. Luego, la frecuencia del modo torsional puede estimarse como el triple de la misma, obteniéndose que es de \((202{,}2\pm0{,}1)\,\mathrm{kHz}\).
 
 
 En la Figura~\ref{fig:lineal-histeresis}(a), para el barrido con
@@ -108,8 +109,7 @@ de 50 Hz del espectrograma, la frecuencia dominante al comienzo
 $f_0$ ($65{,}08\,\mathrm{kHz}$). Ambas diferencias son menores que un bin y
 no se resuelven en este análisis.
 
-La linealización de la envolvente del ajuste existente en (b) y de la frecuencia en (c) se muestra en (d) respecto del mismo origen temporal. Las tasas exponenciales independientes son $\lambda_A=13{,}04\,\mathrm{s}^{-1}$ y $\lambda_f=27{,}48\,\mathrm{s}^{-1}$; con el eje temporal en milisegundos, las pendientes son $-0{,}0130$ y $-0{,}0275\,\mathrm{ms}^{-1}$. Su cociente en magnitud es $|m_f/m_A|=2{,}11$, aproximadamente el doble, aunque los ajustes corresponden a intervalos distintos: 50--200 ms para la envolvente y 60--144 ms para la frecuencia.
-\par\noindent\textbf{TODO:} Revisar este pasaje sobre las pendientes y sus unidades. La redacción no es clara. También falta explicar qué significa el término logaritmo normalizado.\par
+La linealización de la envolvente del ajuste existente en (b) y de la frecuencia en (c) se muestra en (d) respecto del mismo origen temporal. Las tasas exponenciales independientes son $\lambda_A=13{,}04\,\mathrm{s}^{-1}$ y $\lambda_f=27{,}48\,\mathrm{s}^{-1}$, equivalentes a $\Gamma_A=13{,}04\,\mathrm{Hz}$ y $\Gamma_f=27{,}48\,\mathrm{Hz}$. En las unidades del gráfico, las pendientes son $m_A=-\lambda_A\times10^{-3}=-0{,}0130\,\mathrm{ms}^{-1}$ y $m_f=-\lambda_f\times10^{-3}=-0{,}0275\,\mathrm{ms}^{-1}$, de modo que las tasas positivas corresponden a las pendientes negativas con $|m|=10^{-3}\Gamma$ al convertir de segundos a milisegundos. Su cociente en magnitud es $|m_f/m_A|=2{,}11$, aproximadamente el doble, aunque los ajustes corresponden a intervalos distintos: 50--200 ms para la envolvente y 60--144 ms para la frecuencia.
 
 \onecolumngrid
 \clearpage
