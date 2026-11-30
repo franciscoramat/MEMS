@@ -22,8 +22,21 @@ discontinuo al ajuste constante para $V_{\mathrm{ac}}\ge0.14$ V.}
 
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=\textwidth]{../Figuras_paper/ringdown_1625_notebook_2x2.pdf}
-\caption{Registro de ringdown 1625. \textbf{(a)} Señales originales CH1 y CH2 alineadas con el corte; el recuadro muestra la envolvente suavizada de CH2 antes del corte. \textbf{(b)} Señal filtrada de CH1, envolvente medida y ajuste exponencial existente. \textbf{(c)} Espectrograma de potencia relativa, cresta central seguida y ajuste exponencial de frecuencia. \textbf{(d)} Datos y rectas de las linealizaciones logarítmicas de la envolvente y de la frecuencia central, ambas respecto del mismo tiempo desde el corte. El sombreado señala el intervalo utilizado para ajustar la frecuencia (60--144 ms); el ajuste de envolvente conserva su intervalo original desde 50 ms hasta el final del registro.}\label{fig:ringdown-1625}
+\begin{minipage}{\textwidth}
+\centering
+\begin{minipage}[t]{.43\textwidth}
+\vspace{0pt}
+\includegraphics[width=1.0405\linewidth]{../Figuras_paper/ringdown_1625_raw_channels_inset.pdf}%
+\\[-1pt]
+\includegraphics[width=.90\linewidth]{../Figuras_paper/ringdown_1625_spectrogram_logpower.pdf}
+\end{minipage}\hspace{.02\textwidth}
+\begin{minipage}[t]{.49\textwidth}
+\vspace{0pt}\centering
+\includegraphics[width=.80\linewidth]{../Figuras_paper/ringdown_1625_decay.pdf}\\[-1pt]
+\includegraphics[width=.90\linewidth]{../Figuras_paper/ringdown_1625_linearized_exponential_fits.pdf}
+\end{minipage}%
+\end{minipage}%
+\caption{Registro de ringdown 1625. \textbf{(a)} Señales originales de Canal 1 y Canal 2 alineadas con el corte; el recuadro muestra la envolvente suavizada de Canal 2 antes del corte. \textbf{(b)} Señal filtrada de Canal 1, envolvente medida y ajuste exponencial existente. \textbf{(c)} Espectrograma de potencia relativa, cresta central seguida y ajuste exponencial de frecuencia. \textbf{(d)} Datos y rectas de las linealizaciones logarítmicas de la envolvente y de la frecuencia central, ambas respecto del mismo tiempo desde el corte. Las pendientes son $m_A=-0{,}0130\,\mathrm{ms}^{-1}$ para la envolvente y $m_f=-0{,}0275\,\mathrm{ms}^{-1}$ para la frecuencia central; los intervalos de ajuste son 50--200 ms para la envolvente y 60--144 ms para la frecuencia.}\label{fig:ringdown-1625}
 \end{figure*}
 
 La Figura~\ref{fig:barridos-amplitud} re\'une los barridos corregidos,
@@ -96,6 +109,7 @@ $f_0$ ($65{,}08\,\mathrm{kHz}$). Ambas diferencias son menores que un bin y
 no se resuelven en este análisis.
 
 La linealización de la envolvente del ajuste existente en (b) y de la frecuencia en (c) se muestra en (d) respecto del mismo origen temporal. Las tasas exponenciales independientes son $\lambda_A=13{,}04\,\mathrm{s}^{-1}$ y $\lambda_f=27{,}48\,\mathrm{s}^{-1}$; con el eje temporal en milisegundos, las pendientes son $-0{,}0130$ y $-0{,}0275\,\mathrm{ms}^{-1}$. Su cociente en magnitud es $|m_f/m_A|=2{,}11$, aproximadamente el doble, aunque los ajustes corresponden a intervalos distintos: 50--200 ms para la envolvente y 60--144 ms para la frecuencia.
+\par\noindent\textbf{TODO:} Revisar este pasaje sobre las pendientes y sus unidades. La redacción no es clara. También falta explicar qué significa el término logaritmo normalizado.\par
 
 \onecolumngrid
 \clearpage
