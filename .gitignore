@@ -2,3 +2,24 @@ main.pdf
 main.log
 main.aux
 main.out
+
+# Artefactos generados por LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+*.idx
+*.ind
+*.ilg
+*.xdv
+main-preview*.png
