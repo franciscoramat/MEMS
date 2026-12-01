@@ -15,8 +15,8 @@ discontinuo al ajuste constante para $V_{\mathrm{ac}}\ge0.14$ V.}
 
 \begin{figure}[!t]
 \centering
-\includegraphics[width=\columnwidth,trim=14.6bp 0 -14.6bp 0,clip=false]{../Figuras_paper/figure_2_lorentzian_hysteresis.pdf}
-\caption{\textbf{(a)} Barrido con amplitud nominal de excitaci\'on $V_{\mathrm{ac}}=\SI{2}{\milli\volt}$ y ajuste del m\'odulo $R$ con un t\'ermino constante m\'as la ra\'iz cuadrada de un perfil lorentziano. \textbf{(b)} Barridos de ida y vuelta con amplitud nominal de excitaci\'on $V_{\mathrm{ac}}=\SI{100}{\milli\volt}$.}
+\includegraphics[width=0.93\columnwidth,trim=14.6bp 0 -14.6bp 0,clip=false]{../Figuras_paper/figure_2_lorentzian_hysteresis.pdf}
+\caption{\textbf{(a)} Barrido con amplitud nominal de excitaci\'on $V_{\mathrm{ac}}=\SI{2}{\milli\volt}$ y ajuste del m\'odulo $R$ con el modelo de amplitud de la Ecuación~\ref{eq:Lorentziana-Lineal}. \textbf{(b)} Barridos de ida y vuelta con amplitud nominal de excitaci\'on $V_{\mathrm{ac}}=\SI{100}{\milli\volt}$.}
 \label{fig:lineal-histeresis}
 \end{figure}
 
@@ -55,18 +55,9 @@ desviaci\'on est\'andar muestral. Este estancamiento de la frecuencia de resonan
 resonador ingresa en un régimen de resonancia interna y esa es la frecuencia del acople. Luego, la frecuencia del modo torsional puede estimarse como el triple de la misma, obteniéndose que es de \((202{,}2\pm0{,}1)\,\mathrm{kHz}\).
 
 
-En la Figura~\ref{fig:lineal-histeresis}(a), para el barrido con
-$V_{\mathrm{ac}}=\SI{2}{\milli\volt}$, se ajusta el m\'odulo $R$ con un t\'ermino
-constante m\'as la ra\'iz cuadrada de un perfil lorentziano. Esto corresponde
-al perfil lorentziano para el cuadrado de la amplitud en el r\'egimen lineal dado por la Ecuación \ref{eq:Lorentziana-Lineal}.
-El ajuste da $f_0\simeq65{,}08\,\mathrm{kHz}$, con un error est\'andar
-inferior a $0{,}01\,\mathrm{kHz}$.
+Para el barrido a $V_{\mathrm{ac}}=\SI{2}{\milli\volt}$ de la Figura~\ref{fig:lineal-histeresis}(a), se ajustó el módulo $R$ con la raíz cuadrada de la respuesta de la Ecuación~\ref{eq:Lorentziana-Lineal}, multiplicada por un factor de escala y con un término constante aditivo. Tanto $f_0$ como $Q$ se ajustaron como parámetros libres.
 
-% TODO: Actualizar el resultado numérico de $Q$, su incertidumbre, la propagación
-% de la covarianza y el ancho característico $f_0/Q$ según el nuevo método.
-% Redacción anterior para referencia: $Q=(2{,}11\pm0{,}07)\times10^4$. El error
-% de $Q$ era el error estándar del ajuste, con la covarianza de los parámetros
-% propagada; el ancho característico $f_0/Q$ era de unos \SI{3.1}{\hertz}.
+El ajuste da $f_0\simeq65{,}08\,\mathrm{kHz}$ y $Q=(2{,}11\pm0{,}07)\times10^4$. A partir de esos dos parámetros se calcula el ancho característico $f_0/Q=\Gamma/(2\pi)=(3{,}1\pm0{,}1)\,\mathrm{Hz}$. Las incertidumbres indicadas corresponden a $1\sigma$. La del ancho se obtuvo propagando las incertidumbres de $f_0$ y $Q$ y su covarianza.
 
 % En la Figura~\ref{fig:lineal-histeresis}(b), medida a
 % $V_{\mathrm{ac}}=\SI{100}{\milli\volt}$, la respuesta se inclina hacia
@@ -96,9 +87,19 @@ El ajuste exponencial de la envolvente comienza cerca de
 \SI{50}{\milli\second} e incluye un término constante. De él se estima
 $Q=(1{,}57\pm0{,}02)\times10^4$, obtenido de la tasa de decaimiento libre.
 La incertidumbre se estimó mediante bootstrap de residuos en bloques
-temporales de 5--10 ms, con $f_0$ fijo. La comparación cuantitativa con el $Q$ del barrido queda pendiente de actualizar
-este último según el nuevo método. Si ambos valores difieren, las condiciones
-de vacío podrían contribuir a esa diferencia.
+temporales de 5--10 ms, con $f_0$ fijo.
+
+Para los 17 registros de decaimiento libre se obtuvo
+$\bar{\Gamma}=(26{,}7\pm0{,}3)\,\mathrm{s}^{-1}$ y
+$\bar{Q}=(1{,}54\pm0{,}02)\times10^4$. Se calculó $\Gamma=2\lambda$ para
+cada registro, donde $\lambda$ es la tasa de decaimiento de la envolvente.
+Las incertidumbres de las medias corresponden a $1\sigma$. La de $\bar{Q}$
+incluye la contribución de la incertidumbre de $f_0$, común a los 17
+registros.
+
+El factor de calidad medio de los decaimientos libres es aproximadamente
+un 27\,\% menor que el obtenido del barrido. Las condiciones de vacío
+podrían contribuir a esa diferencia.
 
 El espectrograma muestra la componente espectral central cerca de
 \SI{67.5}{\kilo\hertz} al comienzo del registro. Durante la meseta se

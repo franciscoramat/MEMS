@@ -32,7 +32,7 @@ cúbico a la fuerza restauradora, se obtiene la ecuación de Duffing,
 \end{equation}
 \noindent donde $\Gamma$ es el coeficiente de
 amortiguamiento, $\omega_0$ es la frecuencia de oscilación libre lineal y $\alpha$ es el coeficiente
-cúbico. La fuerza periódica tiene amplitud $F_0$ y frecuencia $f_{\mathrm{exc}}$. A un resonador descrito por esta ecuación le llamaremos resonador de Duffing.
+cúbico. La fuerza periódica tiene amplitud $F_0$ y frecuencia $f_{\mathrm{exc}}$. Un resonador descrito por esta ecuación se denomina resonador de Duffing.
 
 En el régimen lineal, la frecuencia de oscilación libre es
 independiente de la amplitud y la energía del sistema es proporcional a su cuadrado. Si el oscilador se mueve en ausencia de fuerza externa, la ecuación del movimiento es la Ecuación \ref{eq:intro-duffing} en su versión homogénea y sin el término cúbico. Si el amortiguamiento es bajo, la solución viene dada por
@@ -42,17 +42,17 @@ x(t) = A_0 e^{-\frac{\Gamma}{2}t} cos(\omega_0 t + \phi).
 \label{eq:Solucion-OAAm}
 \end{equation}
 
-\noindent Donde la fase $\phi$, asociada a la posición inicial del oscilador, es constante.
-En la caracterización de osciladores resulta de interés estudiar lo que se conoce como respuesta en frecuencia del dispositivo, la dependencia que la energía adquiere como función de $f_{\mathrm{exc}}$ cuando se lo fuerza externamente. La solución a la ecuación del movimiento para el oscilador forzado en el régimen lineal mantiene la misma forma que la dada en la Ecuación \ref{eq:Solucion-OAAm}. Sustituyéndola en la ecuación para el oscilador armónico lineal se haya que cerca de $f_0$ la respuesta en frecuencia sigue un perfil lorentziano cuyo máximo se da cuando $f_{\mathrm{exc}} = f_0$. Es decir, que el cuadrado de la amplitud adquiere una dependencia como la dada en la Ecuación \ref{eq:Lorentziana-Lineal}:  
+\noindent donde la fase $\phi$, asociada a la posición inicial del oscilador, es constante.
+La respuesta en frecuencia describe cómo varía la amplitud de oscilación con la frecuencia de excitación. En el régimen lineal, la respuesta estacionaria oscila a la frecuencia de la fuerza externa. El cuadrado de su amplitud viene dado por
 \begin{equation}
 |A|^2(\omega) =  \frac{F_0^2}{(\omega_0^2 - \omega^2)^2 + \left(\frac{\omega\,\omega_0}{Q}\right)^2},
 \label{eq:Lorentziana-Lineal}
 \end{equation}
-donde $\omega = 2\pi f_{\mathrm{exc}}$ y $\omega_0 = 2\pi f_0$. Aquí Q es el factor de calidad del resonador definido como $Q = \frac{\omega_0}{\Gamma}$.
+donde $\omega = 2\pi f_{\mathrm{exc}}$ y $\omega_0 = 2\pi f_0$. Para amortiguamiento débil, el perfil es aproximadamente lorentziano cerca de $f_0$. El factor de calidad se define como $Q = \frac{\omega_0}{\Gamma}$. En este régimen, $Q$ equivale a $2\pi$ veces el cociente entre la energía almacenada en el resonador y la energía disipada en un ciclo.
 
-Cuando $\alpha \neq 0$, la independencia de la frecuencia con la amplitud se pierde, abandonando así el régimen lineal. Si $\alpha > 0$, para una amplitud $F_0$ fija, el efecto sobre la respuesta en frecuencia es que la curva del oscilador lineal se inclina hacia frecuencias mayores, como se muestra
-en la Figura~\ref{fig:intro-duffing}. Este comportamiento se conoce como endurecimiento. Para una excitación lo suficientemente grande, pueden coexistir dos amplitudes estables a una misma frecuencia.
-La amplitud medida depende entonces del sentido del barrido, lo que da lugar a fenómenos de histéresis. 
+Cuando $\alpha \neq 0$, la frecuencia de oscilación depende de la amplitud. Si $\alpha > 0$, para una misma amplitud de fuerza $F_0$ la curva de respuesta se inclina hacia frecuencias mayores, como muestra la Figura~\ref{fig:intro-duffing}. Este comportamiento se conoce como endurecimiento.
+
+Si la excitación es suficientemente grande, pueden coexistir dos amplitudes estables a una misma frecuencia. En ese intervalo, la amplitud medida depende del sentido del barrido, lo que da lugar a la histéresis.
 
 \begin{figure}[tb]
 \centering
@@ -66,25 +66,23 @@ depende del sentido del barrido. Las curvas son teóricas y provienen de solucio
 \end{figure}
 
 
-Pasando al movimiento libre del oscilador de Duffing, lo que se tiene es que el movimiento ya no es descrito por la Ecuación \ref{eq:Solucion-OAAm}. Pues la fase $\phi$ pasa a ser dependiente del tiempo, una $\phi(t)$. Sustituyendo
+Al apagar la excitación ($F_0 = 0$), el resonador de Duffing evoluciona libremente. En el régimen débilmente no lineal, su movimiento se describe mediante una amplitud $A(t)$ y una fase adicional $\phi(t)$, medida respecto de la fase lineal $\omega_0t$.
 \begin{equation}
 x(t) = A(t) cos(\omega_0 t + \phi(t))
 \label{eq:Solucion-Duffing-Libre}
 \end{equation}
-en la Ecuación \ref{eq:intro-duffing} se obtiene que la amplitud de oscilación mantiene la forma de decaimiento exponencial ya encontrada en el oscilador lineal y es independiente de $\alpha$.
-Mientras que para la fase se encuentra
+Al sustituir esta expresión en la Ecuación~\ref{eq:intro-duffing} con $F_0 = 0$, se obtiene, a primer orden, el mismo decaimiento exponencial de la amplitud que en el caso lineal.
+
+La variación temporal de la fase determina el corrimiento instantáneo de la frecuencia angular respecto de $\omega_0$, dado por
 \begin{equation}
 \dot{\phi}(t) = \frac{3\alpha}{2\omega_0} A^2.
 \label{eq:Derivada-fase}
 \end{equation}
-De estas ecuaciones se ve que es posible caracterizar los coeficientes característicos de la ecuación de movimiento del sistema forzado a partir de la oscilación libre. En la literatura \cite{Polunin-2016} el movimiento de oscilación libre se estudia mediante ensayos conocidos como \textit{ring downs}, los cuales consisten en forzar al sistema a oscilar en su frecuencia de resonancia para una dada amplitud y apagar la excitación externa de modo que se vea una oscilación libre cuya condición inicial es la de resonancia.
+Las evoluciones de $A(t)$ y $\phi(t)$ permiten estimar el amortiguamiento y la no linealidad a partir de la oscilación libre. En un \textit{ring down}~\cite{Polunin-2016}, se excita el resonador a la frecuencia de resonancia correspondiente a una amplitud dada y luego se apaga la fuerza externa. La oscilación libre comienza en el estado alcanzado bajo excitación.
 
-Los picos de la respuesta en frecuencia de un oscilador, donde la transferencia de energía es máxima, se dan en  lo que se conoce como frecuencias de resonancia. En el caso del oscilador lineal la frecuencia de resonancia es $f_0$, mientras que en el oscilador de Duffing con endurecimiento crece con el cuadrado de la amplitud. Cuando un sistema
-se encuentra moviéndose a una frecuencia de resonancia, se dice que se encuentra en uno de sus modos normales de oscilación. A su vez, cuando un a estructura oscila a una frecuencia determinada, aparecen en el espectro en frecuencia picos de transferencia de energía a frecuencias que son múltiplos enteros de ella, a los cuales se los llama armónicos. 
+La frecuencia de resonancia de un modo se identifica por el máximo de su respuesta en amplitud. En el régimen lineal y con amortiguamiento débil, esa frecuencia es aproximadamente $f_0$. En un resonador de Duffing con endurecimiento, aumenta con el cuadrado de la amplitud a primer orden. Los modos normales son patrones de oscilación de la estructura. Los armónicos son componentes a frecuencias que son múltiplos enteros de la frecuencia de oscilación.
 En algunos dispositivos, el corrimiento de la frecuencia de resonancia con la amplitud permite que un modo normal se acerque a una relación entera de frecuencias con la de otro modo normal de
-la misma estructura, haciendo que uno de sus armónicos coincida con otra frecuencia de resonancia. Por ejemplo, si $f_1$ es la frecuencia de oscilación
-del modo principal y $f_3$ la de un modo superior, la condición
-$f_3\simeq 3f_1$ corresponde a una resonancia interna 1:3 donde ambos modos se acoplan. Este acople permite el intercambio de energía entre ambos.
+la misma estructura, haciendo que uno de sus armónicos coincida con otra frecuencia de resonancia. Por ejemplo, si $f_1$ es la frecuencia del modo principal y $f_3$ la de un modo superior, la condición $f_3 \simeq 3f_1$ indica que el tercer armónico del modo principal está cerca de la resonancia del modo superior. La relación $f_1:f_3 \simeq 1:3$ permite el intercambio de energía entre ambos modos.
 
 Durante la excitación, el modo de mayor frecuencia puede almacenar parte
 de la energía que recibe del modo principal. Al realizar un \textit{ring down} y apagar la fuerza externa,
