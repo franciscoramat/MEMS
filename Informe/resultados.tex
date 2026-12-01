@@ -71,8 +71,7 @@ inferior a $0{,}01\,\mathrm{kHz}$.
 % En la Figura~\ref{fig:lineal-histeresis}(b), medida a
 % $V_{\mathrm{ac}}=\SI{100}{\milli\volt}$, la respuesta se inclina hacia
 % frecuencias altas y la rama de ida cae bruscamente.
-En la rama de vuelta, la
-respuesta permanece cerca del fondo en esa regi\'on. Para una misma frecuencia
+En la rama de vuelta, la respuesta permanece cerca del fondo en esa regi\'on. Para una misma frecuencia
 se observan amplitudes distintas entre las ramas. El seguimiento de la
 respuesta en lazo cerrado permitir\'ia medir la curva completa de hist\'eresis.
 En este experimento, la medici\'on qued\'o limitada a las ramas registradas en
@@ -82,7 +81,7 @@ endurecimiento y la hist\'eresis descritos en la introducci\'on.
 
 \subsection{\textit{Ring downs}}
 
-La Figura~\ref{fig:ringdown-1625} muestra un registro de \textit{ringdown}.
+La Figura~\ref{fig:ringdown-1625} muestra un registro de \textit{ring down}.
 Después del corte de la excitación, la envolvente de CH1 permanece casi
 constante durante un intervalo inicial y luego disminuye. Este intervalo
 corresponde al tiempo de coherencia definido en la Introducción.
@@ -94,7 +93,7 @@ ambos sentidos para evitar desfase.
 
 El ajuste exponencial de la envolvente comienza cerca de
 \SI{50}{\milli\second} e incluye un término constante. De él se estima
-$Q=(1{,}57\pm0{,}02)\times10^4$, obtenido de la tasa de decaimiento libre.
+$Q=(1{,}57\pm0{,}02)\times10^4$, obtenido del tiempo característico de decaimiento.
 La incertidumbre se estimó mediante bootstrap de residuos en bloques
 temporales de 5--10 ms, con $f_0$ fijo. La comparación cuantitativa con el $Q$ del barrido queda pendiente de actualizar
 este último según el nuevo método. Si ambos valores difieren, las condiciones
@@ -111,7 +110,7 @@ de 50 Hz del espectrograma, la frecuencia dominante al comienzo
 $f_0$ ($65{,}08\,\mathrm{kHz}$). Ambas diferencias son menores que un bin y
 no se resuelven en este análisis.
 
-La linealización de la envolvente del ajuste existente en (b) y de la frecuencia en (c) se muestra en (d) respecto del mismo origen temporal. Las tasas exponenciales independientes son $\lambda_A=13{,}04\,\mathrm{s}^{-1}$ y $\lambda_f=27{,}48\,\mathrm{s}^{-1}$, equivalentes a $\Gamma_A=13{,}04\,\mathrm{Hz}$ y $\Gamma_f=27{,}48\,\mathrm{Hz}$. En las unidades del gráfico, las pendientes son $m_A=-\lambda_A\times10^{-3}=-0{,}0130\,\mathrm{ms}^{-1}$ y $m_f=-\lambda_f\times10^{-3}=-0{,}0275\,\mathrm{ms}^{-1}$, de modo que las tasas positivas corresponden a las pendientes negativas con $|m|=10^{-3}\Gamma$ al convertir de segundos a milisegundos. Su cociente en magnitud es $|m_f/m_A|=2{,}11$, aproximadamente el doble, aunque los ajustes corresponden a intervalos distintos: 50--200 ms para la envolvente y 60--144 ms para la frecuencia.
+La linealización de la envolvente del ajuste existente en (b) y de la frecuencia en (c) se muestra en (d) respecto del mismo origen temporal. Las tasas exponenciales independientes son $\lambda_A=13{,}04\,\mathrm{s}^{-1}$ y $\lambda_f=27{,}48\,\mathrm{s}^{-1}$, equivalentes a $\Gamma_A=26{,}08\,\mathrm{Hz}$ y $\Gamma_f=27{,}48\,\mathrm{Hz}$. En las unidades del gráfico, las pendientes son $m_A=-\lambda_A\times10^{-3}=-0{,}0130\,\mathrm{ms}^{-1}$ y $m_f=-\lambda_f\times10^{-3}=-0{,}0275\,\mathrm{ms}^{-1}$, de modo que las tasas positivas corresponden a las pendientes negativas con $|m|=10^{-3}\Gamma$ al convertir de segundos a milisegundos. Su cociente en magnitud es $|m_f/m_A|=2{,}11$, aproximadamente el doble, aunque los ajustes corresponden a intervalos distintos: 50--200 ms para la envolvente y 60--144 ms para la frecuencia.
 
 \onecolumngrid
 \clearpage
@@ -141,9 +140,9 @@ mostrar distinto número de bandas laterales visibles.
 
 Para seguir la evolución temporal de la frecuencia durante el ringdown, la Fig.~\ref{fig:frecuencia-instantanea-ringdowns} reúne las trazas de frecuencia instantánea de tres registros y los espectrogramas correspondientes. Los recuadros permiten asociar cada trayectoria con la estructura espectral del registro, mientras que los rótulos indican sus tiempos de coherencia. Las trazas de
 frecuencia instantánea se estimaron a partir de CH1 filtrada con un pasabandas
-Butterworth de 63--72 kHz (diseño de orden 4), aplicado en ambos sentidos.
-Los cruces ascendentes por cero se localizaron por interpolación lineal; a
-cada intervalo entre cruces consecutivos se asignó
+Butterworth entre 63 y 72 kHz de orden 4, aplicado en ambos sentidos.
+Los cruces ascendentes por cero se localizaron por interpolación lineal asignando
+a cada intervalo entre cruces consecutivos
 $f_{\mathrm{inst}}=1/(t_{i+1}-t_i)$ en su punto medio. Durante el tiempo de coherencia, la presencia de más bandas laterales visibles es
 compatible con una modulación de amplitud más marcada de la oscilación,
 reflejada en fluctuaciones de mayor amplitud de su envolvente.
@@ -155,5 +154,6 @@ reflejada en fluctuaciones de mayor amplitud de su envolvente.
 \label{fig:frecuencia-instantanea-ringdowns}
 \end{figure}
 
+En cuanto al análisis del acoplamiento entre modos utilizando el analizador de espectro, no se logró encontrar indicios del mismo. Las bandas laterales del espectro en frecuencia no se detectaron apreciablemente en los espectrogramas, debido a la baja intensidad que presentan respecto a la frecuencia de excitación y el elevado nivel de ruido registrado en las mediciones que se obtienen con el equipo. En el rango de 200 kHz se encuentra un pico, correspondiente al tercer armónico del movimiento excitado. El mismo puede verse 
 \FloatBarrier
 
